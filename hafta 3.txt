@@ -1,0 +1,85 @@
+def fibo(n):
+    if n==0:
+        return 1
+    if n==1:
+        return 1
+    else:
+        return fibo(n-1)+ fibo(n-2)
+
+def fibo(n):
+    if n== 0:
+        return 1
+    if n==1:
+        return 1
+    else:
+        return fibo(n-1) + fibo(n-2)
+a=fibo(8)
+print(a)
+
+
+f=open(irem.'txt','r', encoding='utf-8')
+print(f.read())
+
+with open("ali.txt", "a") as f:
+  f.write("miray")
+miray eklenmiş olur 
+
+f=open(ali.'txt','r', encoding='utf-8')
+print(f.read())
+
+with open("ali.txt", "a") as f:
+  f.write("miray")
+
+dizim=['ırmak','sude','damla','miray']
+for i in dizim :
+    with open (ali.'txt','r', encoding='utf-8') as f:
+    f.write(i)
+    
+
+try:
+    f = open('ali.txt', 'r', encoding='utf-8')
+    print("Dosya içeriği okunuyor:")
+    print(f.read())
+    f.close()
+except FileNotFoundError:
+    print("ali.txt henüz oluşturulmadığı için okunamadı, şimdi oluşturulacak.")
+
+
+with open("ali.txt", "a", encoding="utf-8") as f:
+    f.write("miray\n")
+
+
+dizim = ['ırmak', 'sude', 'damla', 'miray']
+for i in dizim:
+    with open("ali.txt", "a", encoding="utf-8") as f:
+        f.write(i + "\n") 
+
+thisdict = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+d={
+'isim':'ali'
+'yas':23
+}
+
+d={
+'isim':[ali,veli]
+'yas':23
+}
+
+from yf import *
+print(len(sozluk))
+
+from yfs2 import muhammed
+k=[]
+for i in muhammed:
+print(i)
+print(len(i))
+x=i["headwords]
+k.append(x)
+print(k)
+    
+
